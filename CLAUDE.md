@@ -42,7 +42,7 @@ FIELD R&D Lab is the drink-recipe trial app for FIELD, a solo-run drink shop in 
   - Apresso NOVA + AIO+ grinder (coffee only).
   - Kettle set to 70 °C.
 - **Shots:** 20 → 40 g in 25–30 s by default. Medium roast only for now.
-- **Pure Matcha:** Yamito **4 g**, 40 g water at 70 °C, whisk 30 s, no syrup. This is `SENSORY_LOCKED`; do not change it to 5 g.
+- **Pure Matcha:** Llamito matcha (Thai label "ตรา ยามิโตะ", ceremonial grade, 250 g can) **4 g**, 40 g water at 70 °C, whisk 30 s, no syrup. This is `SENSORY_LOCKED`; do not change it to 5 g.
 - **Matcha latte:** test 5 g against 4 g in a blind tasting.
 - **Coconut drinks:**
   - Senorita (Mitr Phol) Nam-Hom coconut syrup + water. No fresh coconut water.
