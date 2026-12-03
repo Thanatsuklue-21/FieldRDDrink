@@ -36,7 +36,7 @@ FIELD R&D Lab is the drink-recipe trial app for FIELD, a solo-run drink shop in 
 - Never commit keys, `.env` files, trial backups or customer data.
 
 ## Shop facts recipes must use (owner-approved, Nov 2026)
-- **Cup:** 16 oz straight PET cup, 98 mm rim. Tube ice shop-wide. Cup weight must match the owner's measured average; the app currently uses 230 g, the POS 210 g, and these must be reconciled.
+- **Cup:** iced drinks use a 16 oz straight PET cup (hot drinks use an 8 oz hot cup), 98 mm rim. Tube ice shop-wide. Cup weight must match the owner's measured average; the app currently uses 230 g, the POS 210 g, and these must be reconciled.
 - **Equipment:**
   - Duchess CM1480B (58 mm, tea only).
   - Apresso NOVA + AIO+ grinder (coffee only).
@@ -47,22 +47,16 @@ FIELD R&D Lab is the drink-recipe trial app for FIELD, a solo-run drink shop in 
 - **Coconut drinks:**
   - Senorita (Mitr Phol) Nam-Hom coconut syrup + water. No fresh coconut water.
   - Coconut Americano: 20 g syrup + 120 g water + shot.
-  - Coconut matcha: 5 g matcha, 40 g water at 70 °C, 20 g syrup, 105 g water.
+  - Coconut matcha (shop recipe v1, 30 Nov): 5.5 g matcha, 45 g water at 70 °C, 20 g syrup, 115 g cold water.
 - **Condensed milk:** Carnation Plus is sweetened condensed milk (65% milk), not creamer. Check the label on each lot.
 - **Sweetness:** `หวาน` 100% · `หวานน้อย` 50% · `ไม่หวาน` 0%. Do not use the word "ปกติ".
-- **Opening menu (12):**
-  - อเมริกาโน่
-  - ลาเต้
-  - เอสเย็น
-  - กาแฟโบราณ (made from fresh beans through the machine, not boran powder)
-  - ชาใต้
-  - เพียวมัทฉะ
-  - มัทฉะลาเต้
-  - มัทฉะมะพร้าว
-  - อเมริกาโน่มะพร้าว
-  - โกโก้ (instant)
-  - บ๊วยโซดา
-  - อเมริกาโน่ร้อน
+- **Opening menu (14, owner 30 Nov 2026).** Source of truth: the shop-recipe (สูตรร้าน) tab and the FIELD Way doc.
+  - Iced (11): อเมริกาโน่ · ลาเต้ · เอสเย็น · อเมริกาโน่มะพร้าว · ชาใต้ · เพียวมัทฉะ · มัทฉะลาเต้ · มัทฉะมะพร้าว · โกโก้ · บ๊วยโซดา · แดงโซดา
+  - Hot (3, 8 oz hot cup): อเมริกาโน่ร้อน · ชาใต้ร้อน · เพียวมัทฉะร้อน
+  - Hot milk drinks added 3 Dec: ลาเต้ร้อน · มัทฉะลาเต้ร้อน · โกโก้ร้อน. Price 55 is proposed, not confirmed.
+  - กาแฟโบราณ was cut on 30 Nov and is a rotating item only.
+  - Cocoa is Cholada Premium 100% powder.
+  - One sweetness level only: the 2 coconut drinks and แดงโซดา.
 
   No blended drinks.
 - **Costing:**
